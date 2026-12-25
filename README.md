@@ -12,7 +12,7 @@
 
 ## Политика конфиденциальности
 
-[Читать политику конфиденциальности](https://ВАШ_ЛОГИН.github.io/rovno-privacy/privacy-policy.html)
+[Читать политику конфиденциальности](https://akbako.github.io/rovno-privacy/privacy-policy.html)
 
 ## Поддержка
 
